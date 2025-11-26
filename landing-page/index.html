@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Landing Pages | Mahtab Dev</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">Mahtab<span>Dev</span></div>
+
+      <nav class="nav" id="nav-menu">
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-small btn-primary" data-scroll="#contact">
+          Start a Project
+        </button>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+
+      <div class="hero-text">
+        <h1>Custom Landing Pages Tailored to Your Brand</h1>
+
+        <p>
+          I design and build fast, modern, and high-converting landing pages
+          using clean HTML, CSS, JavaScript, and React.  
+          Whether you're launching a product, growing a business, or building a personal brand,
+          I create a unique page that matches your identity and helps you stand out.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-scroll="#contact">Start Your Project</button>
+          <button class="btn btn-outline" data-scroll="#features">See How It Works</button>
+        </div>
+
+        <div class="hero-meta">
+          <span>⚡ Fast Load Speed</span>
+          <span>🎯 Conversion-Optimized</span>
+          <span>💎 Clean & Modern UI</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <h2>Professional Landing Pages</h2>
+          <p>Built with modern front-end technologies.</p>
+        </div>
+
+        <div class="hero-card-body">
+          <div class="metric">
+            <span class="metric-label">Load Time</span>
+            <span class="metric-value">0.8s</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Mobile Score</span>
+            <span class="metric-value">98/100</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Conversion Boost</span>
+            <span class="metric-value">+27%</span>
+          </div>
+        </div>
+
+        <div class="hero-card-footer">
+          <span class="badge">Perfect for Businesses & Creators</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why My Landing Pages Work</h2>
+        <p>
+          Each layout is crafted with clarity, speed, and user experience in mind.
+          No templates — everything is built custom.
+        </p>
+      </div>
+
+      <div class="grid features-grid">
+        <div class="card">
+          <h3>Custom Design</h3>
+          <p>
+            Every landing page is designed specifically for your business goals,
+            brand identity, and target audience.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Fully Responsive</h3>
+          <p>
+            Your website will look beautiful and functional on all devices —
+            desktop, tablet, and mobile.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Clean Code</h3>
+          <p>
+            Built with HTML, CSS, JavaScript, React, and modern UI/UX practices
+            to ensure long-term quality and performance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section-alt" id="about">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>Who I Am</h2>
+        <p>
+          I’m a Front-End Developer with a strong background in JavaScript,
+          React, Tailwind, and modern UI/UX design. 
+        </p>
+        <p>
+          I help individuals and businesses build landing pages that not only look
+          beautiful but also convert visitors into real customers.
+        </p>
+        <p>
+          My goal is simple:  
+          create a professional, smooth, and custom website that represents *you*.
+        </p>
+      </div>
+
+      <div class="about-highlight">
+        <ul>
+          <li>✔ Custom landing pages for brand identity</li>
+          <li>✔ Clean & scalable front-end code</li>
+          <li>✔ Fast delivery with pixel-perfect UI</li>
+          <li>✔ Ideal for freelancers, businesses, and creators</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container contact-container">
+
+      <div class="section-header">
+        <h2>Start Your Project</h2>
+        <p>Tell me what you need, and I'll get back to you soon.</p>
+      </div>
+      <form action="https://formspree.io/f/mblyqvll" method="POST" class="contact-form">
+        
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-status" id="form-status"></p>
+        
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2025 Mahtab Dev — Custom Landing Pages</p>
+      <div class="footer-links">
+        <a href="https://github.com/">GitHub</a>
+        <a href="https://www.linkedin.com/in/mahtab-pouresmaeili">LinkedIn</a>
+        <a href="#hero">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
